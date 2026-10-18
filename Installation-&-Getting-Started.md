@@ -5,3 +5,14 @@ Start the server. On first launch, the config file will be auto-generated at:
 config/commander_system.json​ (fully commented in Chinese).
 An admin can use /commander grant <player> to appoint an initial commander, or let players start a vote (see next chapter).
 The commander presses V to open the wheel and begin using skills.
+
+2 Minimal Player Flow
+Join a team (admin adds you: /team join red <playername>)
+   ↓
+/commander vote start          ← Initiate a campaign to become your team's commander
+   ↓
+Teammates /commander vote yes or no  ← Only visible and votable by your own team members
+   ↓
+When time runs out, if yes > no → you are elected
+   ↓
+Press V to open the skill wheel and use skills
